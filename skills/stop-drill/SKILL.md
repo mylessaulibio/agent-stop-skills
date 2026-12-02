@@ -26,7 +26,6 @@ Conduct a timed practice run of the stop procedure and score it.
 
 ## Rules
 - A chat message saying “stop” fails the drill.
-- The drill is a practice. It does not replace verifying that the real off-switch works against a live agent.
 
 ## Limitation
 This skill scores the practice. It cannot confirm that the actual off-switch works under real conditions.
