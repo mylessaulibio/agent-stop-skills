@@ -1,3 +1,5 @@
+This repo has moved. The current skills live at https://github.com/mylessaulibio/stop-authority-skills.
+
 # Agent Stop Skills
 
 Five free, complete skills for agent stop authority.
